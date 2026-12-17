@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <h1>Products Table</h1>
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>pid</th>
+          <th>name</th>
+          <th>price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>pen</td>
+          <td>20</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>pencil</td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>book</td>
+          <td>50</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">total</td>
+          <td>80</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>
