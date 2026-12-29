@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.site-header,
+.site-footer {
+  padding: 8px;
+  background: #172554;
+  color: white;
+  text-align: center;
+}
+
+main {
+  max-width: 800px;
+  margin: 16px auto;
+  padding: 0 16px;
+}
+
+.course-card {
+  background: lightblue;
+  margin: 4px 4px;
+  padding: 20px;
+  border-radius: 12px;
+  width: 240px;
+  display: inline-block;
+}
